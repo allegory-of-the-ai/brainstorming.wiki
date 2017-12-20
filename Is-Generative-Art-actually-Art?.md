@@ -39,11 +39,16 @@ How does AI challenge our current onotology for aesthetics? How can current expl
   * I made the paintbrush != I made the painting
 
 ## Sources
+
+### Generative Art
+* Philosophy of Computer Art (focuses on the computer as the medium, not generative art) - https://books.google.com/books?id=GtuOAgAAQBAJ
+* Generative Art after Computers - https://www.generativeart.com/GA2012/phil.pdf
+
+### Philosophy of Art
 * The Myth of OF - https://www.academia.edu/25805884/THE_MYTH_OF_OF
 * Hamilton, James R. The Art of Theater. Malden: Wiley-Blackwell, 2007
 * The Myth of Non-Aesthetic Artistic Value - https://academic.oup.com/pq/article-abstract/61/244/518/1474975
 * The Philosophy of Art (Stephen Davies) - https://books.google.com/books?id=h6bWDgAAQBAJ
 * Philosophy of Art (Noël Carroll) - https://books.google.com/books?id=9fr8ZblIJ28C
 * Beyond Art - https://books.google.com/books?id=Diq3AgAAQBAJ
-* Philosophy of Computer Art (focuses on the computer as the medium, not generative art) - https://books.google.com/books?id=GtuOAgAAQBAJ
 
