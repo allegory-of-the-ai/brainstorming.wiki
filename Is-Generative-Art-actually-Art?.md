@@ -43,6 +43,7 @@ How does AI challenge our current onotology for aesthetics? How can current expl
 ### Generative Art
 * Philosophy of Computer Art (focuses on the computer as the medium, not generative art) - https://books.google.com/books?id=GtuOAgAAQBAJ
 * Generative Art after Computers - https://www.generativeart.com/GA2012/phil.pdf
+* Philosophy of Generative Linguistics (my question - "what is meaning?") - https://books.google.com/books?id=FJ26DAEACAAJ
 
 ### Philosophy of Art
 * The Myth of OF - https://www.academia.edu/25805884/THE_MYTH_OF_OF
