@@ -23,3 +23,7 @@ Mythology on Project Gutenberg -
 * Computational Folkloristics - https://cacm.acm.org/magazines/2012/7/151230-computational-folkloristics/fulltext
 * Using the Emotional Arcs (previously linked paper) for Twitter Sentiment analysis - http://www.uvm.edu/~cdanfort/research/andy-reagan-phd-dissertation.pdf
 * Semantic analysis of folklore to identify commonalities (Can we use Named Entity Recognition to identify "dramatis personae"?)  - https://users.cs.fiu.edu/~markaf/doc/j4.finlayson.2016.jaf.129.55.pdf
+* Online Archetypal Symbol Archive (ARAS) based on Carl Jung - https://aras.org/search/archive?query=spider
+  * Contains a web-searchable archive of images and art works through history and across cultures with detailed descriptions that included symbolic information
+  * I've emailed them about API access as there only seems to be a web-searchable interface and HTML layout. To train a model on this we need better structured/annotated text. This could be doable via scraping.
+  * Access to the data is behind a subscription paywall. This also concerns me but there are copyright issues around the images so that might be why.
