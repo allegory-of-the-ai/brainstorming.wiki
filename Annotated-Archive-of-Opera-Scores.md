@@ -11,4 +11,5 @@
 
 ## Signal Analysis
 * Signal Analysis of Hindustani Classical Music - https://www.amazon.com/Analysis-Hindustani-Classical-Communication-Technology/dp/9811039585
+* Using R to Transcribe music from audio files - http://www.vesnam.com/Rblog/transcribing-music-from-audio-files-2/
 
