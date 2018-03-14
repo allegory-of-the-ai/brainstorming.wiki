@@ -1,21 +1,31 @@
-While I believe text-based learning is not sufficient for true "understanding" and "reasoning", this is where a lot of advanced work has already been done. Ultimately the goal is to derive the archetypal structures in stories from symbols like musical notation and sound frequencies. The exploration here focuses on doing this archetypal structure extraction using NLP and other text processing methods (per Squad). The resulting "Folkloric Archetypal Patterns" (FAP) model should then be applied to real life situations (again, see Squad - https://rajpurkar.github.io/SQuAD-explorer/)
+While I believe text-based learning is not sufficient for true "understanding" and "reasoning", this is where a lot of advanced work has already been done. The exploration here focuses on doing archetypal structure extraction using NLP/NLU and other text processing methods (per Squad). The resulting "Folkloric Archetypal Patterns" (FAP) model should then be applied to real life situations (again, see Squad - https://rajpurkar.github.io/SQuAD-explorer/)
 
-Once symbolic archetypal extraction has occurred, results can be compared with this initial work and tested using the same methods (like Squad).
+This map of archetypes can then be applied to Squad to see a) if there are any improvements in inductive reasoning questions and b) what connections are made between entities/themes in the stories and the archetypes in the model.
 
-Problem - For the initial exploration, I don't want to manually annotate stories. In fact I really don't want to have to manually annotate them at all (that's the problem using musical notation is supposed to solve). Are there already "trained models" I can use that will recognize components of stories?
+Problem - For the initial exploration, I don't want to manually annotate stories. In fact I really don't want to have to manually annotate them at all. 1) Are there already "trained models" I can use that will recognize components of stories? 2) Can we use Named Entity Recognition?
+
+## NLP/NLU
 
 * NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
 * NLP models - http://datacube.wu.ac.at/
 * Gensim - https://radimrehurek.com/gensim/index.html
-* Skip-thought vectors - https://arxiv.org/abs/1506.06726
+* Skip-thought vectors (these are very limited in terms of "understanding") - https://arxiv.org/abs/1506.06726
   * Github: https://github.com/ryankiros/skip-thoughts
   * Paragraph2vec - https://cs.stanford.edu/~quocle/paragraph_vector.pdf
   * sent2vec using fasttext - https://github.com/epfml/sent2vec/
+* 4 approaches to NLU (Percy Liang - SHRDLRN) https://medium.freecodecamp.org/how-natural-language-processing-powers-chatbots-4-common-approaches-a077a4de04d4
+* SHRDLRN (modern day SHRDLU) - http://shrdlurn.sidaw.xyz/acl16/
+
+## Story Shapes
+
 * The Shapes of Stories (what shapes do wikipedia articles have? how does the shape/s help to build/reinforce context?)
   * Overview of Vonegut's story shapes: http://www.mayaeilam.com/2012/01/01/the-shapes-of-stories-a-kurt-vonnegut-infographic/
   * Vonnegut presenting his idea: https://www.youtube.com/watch?v=oP3c1h8v2ZQ
   * Paper where researchers modeled stories into shapes: https://arxiv.org/abs/1606.07772
 * Can we build a contextual model using Mythology and use it as the basis for the Wikipedia articles Q&A? Are there connections that lead to an ability to better answer questions that require additional contextual knowledge? For example is an association made between "Parliament" and "King Arthur's Court" as a governing entity? Does such a connection improve frequency of correct answers that require additional knowledge beyond syntax?
+
+## Folklore
+
 Mythology on Project Gutenberg - 
   * https://www.gutenberg.org/wiki/Mythology_(Bookshelf)
   * https://www.gutenberg.org/wiki/Folklore_(Bookshelf)
