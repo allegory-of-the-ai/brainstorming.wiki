@@ -6,6 +6,7 @@ Problem - For the initial exploration, I don't want to manually annotate stories
 
 ## NLP/NLU
 
+* Semantic Parsing on Freebase from Question-Answer Pairs - https://cs.stanford.edu/~pliang/papers/freebase-emnlp2013.pdf - " the  noise  and  the  difficulty  in  canonicalization make it hard to perform reliable composition, thereby  nullifying  one  of  the  key  benefits  of  semantic  parsing.   An  interesting  midpoint  involves keeping  the  structured  knowledge  base  but  augmenting the predicates," <-- *Can we augment the predicates (somehow) with a model trained on folklore?*
 * NLP in R (see Named Entity Recognition) https://rpubs.com/lmullen/nlp-chapter
 * NLP models - http://datacube.wu.ac.at/
 * Gensim - https://radimrehurek.com/gensim/index.html
