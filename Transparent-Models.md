@@ -4,6 +4,7 @@
 * Transparency is important (Security) - https://azure.github.io/learnAnalytics-DeepLearning-Azure/fooling-images.html
 * "Why Should I Trust You" - https://arxiv.org/abs/1602.04938
 * GridViz - Ad click prediction: a view from the trenches https://research.google.com/pubs/pub41159.html
+* Facets - https://pair-code.github.io/facets/
 
 ## Concept Maps
 * Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
