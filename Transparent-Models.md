@@ -8,6 +8,7 @@
 * Anchors: High-Precision Model-Agnostic Explanations - https://homes.cs.washington.edu/~marcotcr/aaai18.pdf
 * t-SNE - https://distill.pub/2016/misread-tsne/ (Google's take on it - https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space)
 * t-SNE in R - https://cran.r-project.org/web/packages/tsne/
+* critique on sampling methods used in signal processing (possible re-use for reconstructing models from layers?) - https://markusmeister.com/2018/03/20/death-of-the-sampling-theorem/amp/
 
 ## Concept Maps
 * Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
