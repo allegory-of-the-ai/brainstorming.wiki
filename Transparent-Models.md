@@ -10,6 +10,9 @@
 * t-SNE in R - https://cran.r-project.org/web/packages/tsne/
 * critique on sampling methods used in signal processing (possible re-use for reconstructing models from layers?) - https://markusmeister.com/2018/03/20/death-of-the-sampling-theorem/amp/
 * Applying LIME for feature importance - http://www.business-science.io/presentations/2017/11/06/earl-boston-2017.html
+* What Video Games Have to Teach Us About Data Visualization - https://medium.com/@Elijah_Meeks/what-video-games-have-to-teach-us-about-data-visualization-87c25ff7c62f
+* tidy causal directed acyclic graphs (CRAN package) - https://malco.io/2018/03/28/ggdag-0-1-0/
+* Story Telling in Dashboards - http://susielu.com/data-viz/storytelling-in-dashboards
 
 ## Concept Maps
 * Machine-Generated Concept Maps - https://arxiv.org/pdf/1210.7599.pdf
