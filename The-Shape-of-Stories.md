@@ -27,6 +27,8 @@ Problem - For the initial exploration, I don't want to manually annotate stories
 * Tone poems and program music - descriptions by the composer accompany the movements, eg, Smetana "Má vlast", Beethoven's 6th Symphony, Dvořák's 8th symphony, Strauss
   * crowd-source labelling, make it a game, or like captcha (some are known others are not, test accuracy of respondant)
   * teach music, how to listen to symphonies; teach a chatbot how to listen to music so it can teach people?
+* Current methods for signal processing w/ Deep Learning include visualizing frequencies & then applying visual methods for transformation
+* Is there work to create visual representations of stories & potentially apply Deep Learning visual recognition methods?
 
 ## Folklore
 
