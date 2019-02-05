@@ -23,6 +23,7 @@ Problem - For the initial exploration, I don't want to manually annotate stories
   * Overview of Vonegut's story shapes: http://www.mayaeilam.com/2012/01/01/the-shapes-of-stories-a-kurt-vonnegut-infographic/
   * Vonnegut presenting his idea: https://www.youtube.com/watch?v=oP3c1h8v2ZQ
   * Paper where researchers modeled stories into shapes: https://arxiv.org/abs/1606.07772
+  * https://www.theatlantic.com/technology/archive/2016/07/the-six-main-arcs-in-storytelling-identified-by-a-computer/490733/
 * Can we build a contextual model using Mythology and use it as the basis for the Wikipedia articles Q&A? Are there connections that lead to an ability to better answer questions that require additional contextual knowledge? For example is an association made between "Parliament" and "King Arthur's Court" as a governing entity? Does such a connection improve frequency of correct answers that require additional knowledge beyond syntax?
 * Tone poems and program music - descriptions by the composer accompany the movements, eg, Smetana "Má vlast", Beethoven's 6th Symphony, Dvořák's 8th symphony, Strauss
   * crowd-source labelling, make it a game, or like captcha (some are known others are not, test accuracy of respondant)
