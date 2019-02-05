@@ -29,6 +29,7 @@ Problem - For the initial exploration, I don't want to manually annotate stories
   * teach music, how to listen to symphonies; teach a chatbot how to listen to music so it can teach people?
 * Current methods for signal processing w/ Deep Learning include visualizing frequencies & then applying visual methods for transformation
 * Is there work to create visual representations of stories & potentially apply Deep Learning visual recognition methods?
+  * Topic Modeling Use Case - https://emerj.com/ai-podcast-interviews/artificial-intelligence-for-content-marketing-and-content-creation/
 
 ## Folklore
 
